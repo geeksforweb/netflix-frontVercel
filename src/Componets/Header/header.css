@@ -1,0 +1,71 @@
+/* =======================================
+   2. HEADER COMPONENT STYLES 
+   ======================================= */
+
+/* Outer container: Fixed header + transparent initial background */
+.header_outer_container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 68px;
+    background-color: transparent;  /* Transparent before scroll */
+    color: white;
+    transition: background-color 0.4s ease-in, font-weight 0.3s ease-in;
+    z-index: 1000;
+}
+
+/* Header becomes black + bold text when scrolling */
+.nav_black {
+    background-color: #111;  /* Netflix dark background */
+}
+
+.nav_black li {
+    font-weight: 700;  /* Make nav text bold on scroll */
+}
+
+/* Inner container structure */
+.header_container {
+    width: 95%;
+    max-width: 1920px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 4%;
+}
+
+/* Left + Right menu list styles */
+.header_left ul,
+.header_right ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+}
+
+/* Individual list items */
+.header_left li,
+.header_right li {
+    margin-right: 20px;
+    font-size: 0.88rem;
+    cursor: pointer;
+    transition: font-weight 0.3s ease-in-out;
+}
+
+/* Netflix logo styling */
+.netflix_logo {
+    color: #e50914;
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin-right: 30px !important;
+}
+
+/* Right-side icons */
+.header_right li {
+    font-size: 1rem;
+    margin-right: 15px;
+}
+
+
